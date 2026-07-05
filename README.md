@@ -1,6 +1,8 @@
 # Bombay Ferrari – Mumbai Traffic Ecosystem
 
-https://riyak98198-png.github.io/Auto-Rickshaw-Odyssey/
+Deployed Link - https://riya-kumari06.github.io/Bombay-Ferrari-/
+
+This Project has been created for the Recode Hackathon, conducted by Mukesh Patel School of Technology Management and Engineering (MPSTME), where in my team Ecolytes got selected for the 2nd round.
 
 ## Overview
 Bombay Ferrari – The Living Mumbai Traffic Ecosystem is a mobile-friendly 3D simulation where players navigate a yellow-and-black autorickshaw through the chaotic streets of Mumbai. Every ride is unique, and the city environment dynamically changes to create a living and unpredictable traffic ecosystem.
@@ -66,7 +68,7 @@ Bombay Ferrari – The Living Mumbai Traffic Ecosystem is a mobile-friendly 3D s
 
 ## Deployment
 - This project is a single-page HTML + JS and CSS file.
-- To run, either use this link : "https://riyak98198-png.github.io/Auto-Rickshaw-Odyssey/"  or open `index.html` in a browser (mobile or desktop).
+- To run, either use this link : "https://riya-kumari06.github.io/Bombay-Ferrari-/"  or open `index.html` in a browser (mobile or desktop).
 - No server-side setup required.
 
 ## Credits
